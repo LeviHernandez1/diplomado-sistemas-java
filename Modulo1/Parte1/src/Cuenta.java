@@ -71,6 +71,14 @@ public class Cuenta {
         return this.saldo;
     }
 
+    // Por regla de negocio no se implementara el seter para la variable saldo
+    // ya que en ningun sistema bancario permitiria cambiar el dato de saldo solo consultarlo
+    /*
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
+     */
+
     // Depositos, Retiros y Transferencias
     public int depositar (double montoAdepositar) {
         if (montoAdepositar > 0) {

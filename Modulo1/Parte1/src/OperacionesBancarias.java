@@ -21,6 +21,7 @@ public class OperacionesBancarias {
         System.out.println(cuentaX);
 
         // Deposito a una cuenta
+        System.out.println(" -> Depositar *****************" );
         double monto = -111;
         System.out.println("Depositar " + monto + " a la cuenta de Alejandro");
         // Deposito
@@ -32,6 +33,8 @@ public class OperacionesBancarias {
             System.out.println("Codigo F5432, contacte con el administrador");
         }
 
+        // Retiro de una cuenta
+        System.out.println(" -> Retirar *****************" );
         monto = 11;
         System.out.println("Retirar " + monto + " a la cuenta de Alejandro");
         resultado = cuentaA.retirar(monto);
@@ -43,6 +46,8 @@ public class OperacionesBancarias {
             System.out.println("Error " + resultado + " en la transaccion");
         }
 
+        // Transferir
+        System.out.println(" -> Transferir *****************" );
         monto = 50;
         System.out.println("Transferir " + monto + " de la cuenta de Alejandro a la cuenta de Cesar");
         resultado = cuentaA.transferir(monto, cuentaC );
@@ -54,6 +59,5 @@ public class OperacionesBancarias {
         else {
             System.out.println("Error " + resultado + " en la transaccion");
         }
-
     }
 }
