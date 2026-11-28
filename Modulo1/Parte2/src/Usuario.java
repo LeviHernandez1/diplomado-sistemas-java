@@ -1,4 +1,5 @@
-public class Usuario { // public class Usuario extends Object
+public abstract class Usuario { // public class Usuario extends Object
+    // Si una clase es abstract entonces ya no la puedo instanciar (no se puede hacer un new Usuario...)
     // Atributos
     // nombre, contraseña, correo, tipoUsuario, contraseña, nombreCompleto
     private String nombre;
@@ -91,6 +92,12 @@ public class Usuario { // public class Usuario extends Object
     public void setActivo(boolean activo) {
         this.activo = activo;
     }
+
+    // Metodos abstractos
+    public abstract boolean altaEnBBDD(); // Las SubClases tiene que definir/completar el metodo
+    //public abstract boolean cambiaEnBBDD();
+    //public abstract boolean eliminaEnBBDD();
+    //public abstract boolean leeEnBBDD();
 
     /// toString
     @Override

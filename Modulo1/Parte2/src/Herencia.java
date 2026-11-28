@@ -1,6 +1,8 @@
 public class Herencia {
     public static void main(String[] args) {
         System.out.println("Herencia");
+        // Se comenta para el tema de abstract
+        /*
         Usuario objeto1 = new Usuario();
         System.out.println("objeto1 = " + objeto1);
         objeto1.atributoPublico = "Hola";
@@ -58,5 +60,8 @@ public class Herencia {
         Usuario objeto4 = new Cliente();
         // SuperClase objeto = new SubClase(); // Esto si se puede
         System.out.println("objeto4 = " + objeto4);
+
+         */
+
     }
 }

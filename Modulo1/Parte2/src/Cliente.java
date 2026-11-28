@@ -37,6 +37,19 @@ public class Cliente extends Usuario{
         return "algo";
     }
 
+    //
+    public boolean altaEnBBDD(String cadenaDeConexion) {
+        // Conectar usuando la cadena de conexion
+        // Si se pudo conectar entonces ejecuta un INSERT INTO tablaCLientes ...
+        // Dependiendo detectar
+        return true;
+    }
+
+    public boolean altaEnBBDD(){
+        // Usando un cadena de conexion fija/constante, hace el registro en la base de datos (ISERT)
+        return true;
+    }
+
     @Override
     public String toString() {
         // this.toString() // Esto genera recursividad

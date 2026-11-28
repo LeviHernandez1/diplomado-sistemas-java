@@ -25,6 +25,12 @@ public final class Conductor extends Usuario{ // Sera ina clase que no podra cam
     }
 
     @Override
+    public boolean altaEnBBDD(){
+        // hace el INSERT en la tabla tableChoferes
+        return false;
+    }
+
+    @Override
     public String toString() {
         return "Conductor{" +
                 "licencia='" + getLicencia() + '\'' +
