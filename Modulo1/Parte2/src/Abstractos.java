@@ -19,5 +19,15 @@ public class Abstractos {
         Viaje viaje1 = new Viaje();
         if (viaje1.ping())
             viaje1.delete();
+
+        System.out.println("Atributo estatico del OBJETO: " + viaje1.DURACIONMAXIMA);
+
+        // Viaje.DURACIONMAXIMA = 400; // Se necesita quitar final para que funcione
+        System.out.println("Atributo estatico de la CLASE: " + Viaje.DURACIONMAXIMA);
+
+        String mensaje = Viaje.bienvenida();
+        System.out.println(mensaje);
+
+        System.out.println(Viaje.top10Viajes());
     }
 }
