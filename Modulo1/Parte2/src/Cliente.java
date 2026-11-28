@@ -50,6 +50,32 @@ public class Cliente extends Usuario{
         return true;
     }
 
+    // Implementacion de los metodos del ICrud para completar la clase Cliente
+    // Metodos de interfaz ICrud
+    @Override
+    public boolean create(){
+        //INSERT a la tablaClientes
+        return this.altaEnBBDD();
+    }
+
+    @Override
+    public void read(){
+        // SELECT c1,c2 ....FROM tablaClientes
+
+    }
+
+    @Override
+    public boolean update() {
+        // UPDATE a tablaClientes
+        return false;
+    }
+
+    @Override
+    public boolean delete() {
+        // DELETE a tablaClientes
+        return false;
+    }
+
     @Override
     public String toString() {
         // this.toString() // Esto genera recursividad

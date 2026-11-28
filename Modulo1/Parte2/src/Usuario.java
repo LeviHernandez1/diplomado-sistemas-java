@@ -1,4 +1,4 @@
-public abstract class Usuario { // public class Usuario extends Object
+public abstract class Usuario implements ICrud{ // public class Usuario extends Object
     // Si una clase es abstract entonces ya no la puedo instanciar (no se puede hacer un new Usuario...)
     // Atributos
     // nombre, contraseña, correo, tipoUsuario, contraseña, nombreCompleto
