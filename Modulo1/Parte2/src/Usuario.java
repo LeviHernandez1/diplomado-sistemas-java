@@ -1,0 +1,106 @@
+public class Usuario { // public class Usuario extends Object
+    // Atributos
+    // nombre, contraseña, correo, tipoUsuario, contraseña, nombreCompleto
+    private String nombre;
+    private String contrasena;
+    private String correo;
+    private int tipoUsuario;
+    private double edad;
+    private String nombreCompleto;
+    private boolean activo;
+    public String atributoPublico;
+
+    // Metodos
+
+    /// Construnctor(es)
+    public Usuario(){ // Se ejecutara al hacer un usuario x al hacer un Usuario x = new Usuario()
+        this.nombre = "";
+        this.contrasena = "";
+        this.correo = "";
+        this.tipoUsuario = 0;
+        this.nombreCompleto = "";
+        this.activo = false;
+    }
+
+    public Usuario(String user){ // Se ejecutara al hacer un usuario x al hacer un Usuario x = new Usuario()
+        this.setNombre(user);
+        this.contrasena = "xxx";
+        this.correo = "yyy";
+        this.tipoUsuario = 1;
+        this.edad = 32;
+        this.nombreCompleto = "aaaa";
+        this.activo = true;
+    }
+
+    /// get y set
+    public String getNombre() {
+        return this.nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getContrasena() {
+        return this.contrasena;
+    }
+
+    public void setContrasena(String contrasena) {
+        this.contrasena = contrasena;
+    }
+
+    public String getCorreo() {
+        return this.correo;
+    }
+
+    public void setCorreo(String correo) {
+        this.correo = correo;
+    }
+
+    public int getTipoUsuario() {
+        return this.tipoUsuario;
+    }
+
+    public void setTipoUsuario(int tipoUsuario) {
+        this.tipoUsuario = tipoUsuario;
+    }
+
+    public double getEdad() {
+        return this.edad;
+    }
+
+    public void setEdad(double edad) {
+        if (edad >= 18)
+            this.edad = edad;
+        else
+            this.edad = 18;
+    }
+
+    public final String getNombreCompleto() { // Es inmutable final por lo que cualquier cosa aqui no se permite ser sobreescrito en los hijos
+        return this.nombreCompleto;
+    }
+
+    public void setNombreCompleto(String nombreCompleto) {
+        this.nombreCompleto = nombreCompleto;
+    }
+
+    public boolean isActivo() {
+        return this.activo;
+    }
+
+    public void setActivo(boolean activo) {
+        this.activo = activo;
+    }
+
+    /// toString
+    @Override
+    public String toString() {
+        return "Usuario{" +
+                "nombre='" + this.nombre + '\'' +
+                ", correo='" + this.correo + '\'' +
+                ", tipoUsuario=" + this.tipoUsuario +
+                ", activo=" + this.activo +
+                ", " + this.getEdad() + " años " +
+                '}';
+    }
+}
