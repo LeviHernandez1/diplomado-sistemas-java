@@ -72,9 +72,11 @@ public abstract class Usuario implements ICrud{ // public class Usuario extends 
 
     public void setEdad(double edad) {
         if (edad >= 18)
-            this.edad = edad;
-        else
-            this.edad = 18;
+            this.edad = edad; // Edad valida
+        else {
+            IllegalArgumentException nuevaExcepcion = new IllegalArgumentException("Solo mayores de eddad");
+            throw nuevaExcepcion;
+        }
     }
 
     public final String getNombreCompleto() { // Es inmutable final por lo que cualquier cosa aqui no se permite ser sobreescrito en los hijos
