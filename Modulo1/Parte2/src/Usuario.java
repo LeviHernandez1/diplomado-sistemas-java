@@ -1,3 +1,5 @@
+import java.util.Objects;
+
 public abstract class Usuario implements ICrud{ // public class Usuario extends Object
     // Si una clase es abstract entonces ya no la puedo instanciar (no se puede hacer un new Usuario...)
     // Atributos
@@ -111,5 +113,17 @@ public abstract class Usuario implements ICrud{ // public class Usuario extends 
                 ", activo=" + this.activo +
                 ", " + this.getEdad() + " años " +
                 '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Usuario usuario = (Usuario) o;
+        return Double.compare(getEdad(), usuario.getEdad()) == 0 && Objects.equals(getCorreo(), usuario.getCorreo()) && Objects.equals(getNombreCompleto(), usuario.getNombreCompleto());
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(getCorreo(), getEdad(), getNombreCompleto());
     }
 }
