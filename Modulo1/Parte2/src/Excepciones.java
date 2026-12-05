@@ -2,7 +2,7 @@ import java.util.InputMismatchException;
 import java.util.Scanner; // 1
 
 public class Excepciones {
-    public static void metodo (int numero) {
+    public static void metodo (int numero) throws ArithmeticException {
         if (numero == 4) {
             MiExcepcion nuevaExcepcion = new MiExcepcion("entrada del constructor");
             throw nuevaExcepcion;
