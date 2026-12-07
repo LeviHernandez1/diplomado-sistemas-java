@@ -6,7 +6,6 @@ public class Producto {
     private double precio;
     private int existencia;
 
-    // Metodos
     // Constructores
     public Producto() {
         this.setCodigo ("");
@@ -104,7 +103,7 @@ public class Producto {
 
     @Override
     public String toString() {
-        String descripcion = getNombre() + " ($ " + getPrecio() + " )";
+        String descripcion = this.nombre + " ($ " + this.precio + " )";
         return descripcion;
     }
 }
